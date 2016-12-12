@@ -1,0 +1,22 @@
+{|
+|variable
+|purpose
+|-
+|1
+|OS state
+|-
+|2
+|current boot program to load
+|-
+|3
+|keyboard state
+|-
+|100-199
+|boot programs
+|-
+|200
+|keyboard to read variable
+|-
+|201-299
+|keyboard log
+|}
