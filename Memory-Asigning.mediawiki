@@ -1,22 +1,68 @@
-{|
-|variable
-|purpose
+{| class="wikitable"
+! colspan="3" |variable(s)
+!purpose
 |-
-|1
+| rowspan="5" |1-99
+| colspan="3" |control variables
+|-
+| colspan="2" |1
 |OS state
 |-
-|2
+| colspan="2" |2
 |current boot program to load
 |-
-|3
+| colspan="2" |3
 |keyboard state
 |-
-|100-199
+|
+|
+|
+|-
+| rowspan="3" |100-199
+| colspan="3" |boot programs
+|-
+| colspan="2" |100-199
 |boot programs
 |-
-|200
-|keyboard to read variable
+|
+|
+|
 |-
-|201-299
+| rowspan="4" |200-299
+| colspan="3" |keyboard log
+|-
+| colspan="2" |200
+|current keyboard read write
+|-
+| colspan="2" |201-299
 |keyboard log
+|-
+|
+|
+|
+|-
+|300-399
+| colspan="3" |currently unused
+|-
+|400-499
+| colspan="3" |currently unused
+|-
+| rowspan="5" |500-599
+| colspan="3" |secure area
+|-
+| rowspan="3" |500-510
+| colspan="2" |password
+|-
+|500
+|current password read/write
+|-
+|501-510
+|password
+|-
+|
+|
+|
+|-
+|1000+
+| colspan="3" |dynamically assignable memory
 |}
