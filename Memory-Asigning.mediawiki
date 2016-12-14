@@ -1,68 +1,136 @@
 {| class="wikitable"
+|+Variable Positions
 ! colspan="3" |variable(s)
 !purpose
+!state
+!meaning
 |-
-| rowspan="5" |1-99
-| colspan="3" |control variables
+| rowspan="9" |1-99
+| colspan="5" |control variables
 |-
-| colspan="2" |1
-|OS state
+| colspan="2" rowspan="4" |1
+| rowspan="4" |OS state
+|0
+|off
+|-
+|1
+|on
+|-
+|2
+|waiting for logon
+|-
+|3
+|logged on
 |-
 | colspan="2" |2
-|current boot program to load
+| colspan="3" |current boot program to load
 |-
-| colspan="2" |3
-|keyboard state
+| colspan="2" rowspan="3" |3
+| rowspan="3" |keyboard state
+|0
+|off
 |-
-|
-|
-|
+|1
+|starting
 |-
-| rowspan="3" |100-199
-| colspan="3" |boot programs
+|2
+|on
+|-
+| rowspan="2" |100-199
+| colspan="5" |boot programs
 |-
 | colspan="2" |100-199
-|boot programs
+| colspan="3" |boot programs
 |-
-|
-|
-|
-|-
-| rowspan="4" |200-299
-| colspan="3" |keyboard log
+| rowspan="3" |200-299
+| colspan="5" |keyboard log
 |-
 | colspan="2" |200
-|current keyboard read write
+| colspan="3" |current keyboard read write
 |-
 | colspan="2" |201-299
-|keyboard log
-|-
-|
-|
-|
+| colspan="3" |keyboard log
 |-
 |300-399
-| colspan="3" |currently unused
+| colspan="5" |currently unused
 |-
 |400-499
-| colspan="3" |currently unused
+| colspan="5" |currently unused
 |-
-| rowspan="5" |500-599
-| colspan="3" |secure area
+| rowspan="4" |500-599
+| colspan="5" |secure area
 |-
 | rowspan="3" |500-510
-| colspan="2" |password
+| colspan="4" |password
 |-
 |500
-|current password read/write
+| colspan="3" |current password read/write
 |-
 |501-510
-|password
+| colspan="3" |password
 |-
-|
-|
-|
+| rowspan="20" |600-699
+| colspan="5" |search variables
+|-
+| rowspan="10" |600-609
+| colspan="4" |search control variables
+|-
+| rowspan="3" |600
+| rowspan="3" |search state
+|0
+|off
+|-
+|1
+|starting
+|-
+|2
+|on
+|-
+|601
+| colspan="3" |current search read
+|-
+|602
+| colspan="3" |currently unused
+|-
+|603
+| colspan="3" |end of current items name
+|-
+|604
+| colspan="3" |search phase
+|-
+|605
+| colspan="3" |start of current items name
+|-
+|606
+| colspan="3" |number of search character matches
+|-
+| rowspan="3" |610-619
+| colspan="4" |name of searched for item
+|-
+|610
+| colspan="3" |current search name read write
+|-
+|611-619
+| colspan="3" |search name
+|-
+| rowspan="3" |620-629
+| colspan="4" |position of searched for item
+|-
+|620
+| colspan="3" |position read/write
+|-
+|621-629
+| colspan="3" |position
+|-
+| rowspan="3" |650-659
+| colspan="4" |search manual position
+|-
+|650
+| colspan="3" |search manual position read write
+|-
+|651-659
+| colspan="3" |search manual position
 |-
 |1000+
-| colspan="3" |dynamically assignable memory
+| colspan="5" |dynamically assignable memory
 |}
