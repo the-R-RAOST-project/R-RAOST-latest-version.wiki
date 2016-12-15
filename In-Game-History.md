@@ -1,0 +1,1 @@
+the first coders were philosophers from tylos that did a little tinkering and inverting on the side and wanted a way of changing what automatons did. so they got together and formed the tylon code union and created tylon-T or Tylon-Tipicle the standard code for editing automatons. it was stored in the automatons abadci and operated on clockwork powered by a water clock.
