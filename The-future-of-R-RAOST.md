@@ -1,7 +1,6 @@
 this is a page on the future innovations that will be added to R-RAOST.
 ***
 # CLT upgrades
-implement the / pre-fix.
 
 # Memory Assigning
 1. the securer area will be moved to variables 50-99
