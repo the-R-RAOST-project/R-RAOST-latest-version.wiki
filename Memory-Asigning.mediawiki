@@ -69,10 +69,10 @@
 |501-510
 | colspan="3" |password
 |-
-| rowspan="20" |600-699
+| rowspan="23" |600-699
 | colspan="5" |search variables
 |-
-| rowspan="10" |600-609
+| rowspan="13" |600-609
 | colspan="4" |search control variables
 |-
 | rowspan="3" |600
@@ -103,6 +103,15 @@
 |-
 |606
 | colspan="3" |number of search character matches
+|-
+|607
+| colspan="3" |Pos protector
+|-
+|608
+| colspan="3" |end of current items pos
+|-
+|609
+| colspan="3" |/ read/write
 |-
 | rowspan="3" |610-619
 | colspan="4" |name of searched for item
