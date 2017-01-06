@@ -11,4 +11,4 @@ You are allowed to:
 
 Until you discover (or are avoiding notification) that these terms and conditions are changed or forever (which ever happens first).
 
-Any redistribution or modifications must in someway say somewhere that they are descended from R-RAOST 0.1 made by el komodos drago and must state that any redistribution of this must say so.
+Any redistribution or modifications must in someway say somewhere that they are descended from R-RAOST made by el komodos drago and must state that any redistribution of this must say so.
