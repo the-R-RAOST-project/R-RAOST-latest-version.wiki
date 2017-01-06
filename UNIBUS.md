@@ -1,0 +1,1 @@
+to run a R-RAOST system you needed 3 programs running at the same time that only need to be run one or the other and so to fix this we present UNIBUS that integrates the BUS, LIS and [CLT](https://github.com/the-R-RAOST-project/R-RAOST-latest-version/wiki/CLT-(Command-Line-Terminal)) into one item called the UNIBUS or UNIted Boot Up Script.
