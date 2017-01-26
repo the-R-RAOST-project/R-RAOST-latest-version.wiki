@@ -1,0 +1,1 @@
+reman-r epsilon is the latest Reman-R varient sporting the new feature of while loops. these will be put to use on this version of reman r.
