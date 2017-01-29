@@ -5,10 +5,13 @@
 !state
 !meaning
 |-
-| rowspan="9" |1-99
+| rowspan="17" |1-99
 | colspan="5" |control variables
 |-
-| colspan="2" rowspan="4" |1
+| rowspan="9" |1-9
+| colspan="4" |vital variables
+|-
+| rowspan="4" |1
 | rowspan="4" |OS state
 |0
 |off
@@ -22,10 +25,10 @@
 |3
 |logged on
 |-
-| colspan="2" |2
+|2
 | colspan="3" |current boot program to load
 |-
-| colspan="2" rowspan="3" |3
+| rowspan="3" |3
 | rowspan="3" |keyboard state
 |0
 |off
@@ -35,6 +38,29 @@
 |-
 |2
 |on
+|-
+| rowspan="7" |10-19
+| colspan="4" |memory storage allocater 
+|-
+| rowspan="3" |10
+| rowspan="3" |mode
+|0
+|off
+|-
+|1
+|allocating memory
+|-
+|2
+|allocating storage
+|-
+|11
+| colspan="3" |output
+|-
+|13
+| colspan="3" |memory read write
+|-
+|14
+| colspan="3" |storage read write
 |-
 | rowspan="2" |100-199
 | colspan="5" |boot programs
@@ -69,14 +95,14 @@
 |501-510
 | colspan="3" |password
 |-
-| rowspan="23" |600-699
+| rowspan="27" |600-699
 | colspan="5" |search variables
 |-
-| rowspan="13" |600-609
+| rowspan="17" |600-609
 | colspan="4" |search control variables
 |-
-| rowspan="3" |600
-| rowspan="3" |search state
+| rowspan="7" |600
+| rowspan="7" |search state
 |0
 |off
 |-
@@ -84,7 +110,19 @@
 |starting
 |-
 |2
-|on
+|finding name
+|-
+|3
+|finding position
+|-
+|4
+|checking name
+|-
+|5
+|checking position
+|-
+|6
+|finding start
 |-
 |601
 | colspan="3" |current search read
@@ -96,7 +134,7 @@
 | colspan="3" |end of current items name
 |-
 |604
-| colspan="3" |search phase
+| colspan="3" |currently unused used to be search phase
 |-
 |605
 | colspan="3" |start of current items name
@@ -105,7 +143,7 @@
 | colspan="3" |number of search character matches
 |-
 |607
-| colspan="3" |Pos protector
+| colspan="3" |currently unused used to be pos protector
 |-
 |608
 | colspan="3" |end of current items pos
