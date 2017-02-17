@@ -10,4 +10,5 @@ CLT 0.1.1 as part of the apps upgrade did not run anything that began with *.
 CLT 0.2 has added the ability to run commands stored in the [/C/ folder](https://github.com/the-R-RAOST-project/R-RAOST-latest-version/wiki/Commands-folder-(C)) with the prefix /.
 # Security
 _[see also : Security](https://github.com/the-R-RAOST-project/R-RAOST-latest-version/wiki/Security)_
+
 other then the security implemented upon the keyboard no security is implemented on user commands or applications run via the command line terminal.
