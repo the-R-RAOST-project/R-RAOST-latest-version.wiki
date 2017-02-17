@@ -6,4 +6,4 @@ the keyboard currently does not type manual or variables depending on security m
 # security mode
 different security modes mean different characters can be typed.
 # Application security
-application security will prevent some characters from being run but has not been implemented yet.
+application security will prevent some commands from being run via the command prefix in the CLT but has not been implemented yet.
