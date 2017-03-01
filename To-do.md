@@ -11,6 +11,7 @@ this is a page on the future innovations that will be added to R-RAOST.
 
 # security
 1. [application security](https://github.com/the-R-RAOST-project/R-RAOST-latest-version/wiki/Security#application-security) will hopefully be got running.
+2. security settings will be moved to /I/secur from the UNIBUS.
 
 # bug fixes
 1. fix the way of running variables
